@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest --coverage"
   },
   "dependencies": {
     "vue": "^3.4.26",
@@ -21,9 +24,15 @@
     "@types/serviceworker": "^0.0.116",
     "@vite-pwa/assets-generator": "^0.2.4",
     "@vitejs/plugin-vue": "^5.0.4",
+    "@vitest/coverage-v8": "^4.0.6",
+    "@vitest/ui": "^4.0.6",
+    "@vue/test-utils": "^2.4.6",
+    "happy-dom": "^20.0.10",
+    "jsdom": "^27.1.0",
     "typescript": "^5.2.2",
     "vite": "^5.2.10",
     "vite-plugin-pwa": "^0.20.5",
+    "vitest": "^4.0.6",
     "vue-tsc": "^2.0.16",
     "workbox-window": "^7.3.0"
   },
